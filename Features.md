@@ -2,6 +2,7 @@
 
 ### AutoFillet
 
+[[https://github.com/oscilococcinum/HybridDesign/main/Resources/Icons/AutoFillet_HybridDesign.svg|alt=octocat]]
 <img src="Resources/Icons/AutoFillet_HybridDesign.svg" width="64"/>
 
 ![autofillet gif](Resources/Media/autofillet.gif)
